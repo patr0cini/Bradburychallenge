@@ -1203,5 +1203,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-11-28T04:41:15.594Z"
+  },
+  "2026-11-29": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/milton-and-did-those-feet-ancient-time",
+      "title": "Milton: And did those feet in ancient time",
+      "author": "William Blake",
+      "url": "https://rpo.library.utoronto.ca/content/milton-and-did-those-feet-ancient-time",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/who-says-michelangelo-was-right-conflicting-visions-of-the-past-in-early-modern-prints",
+      "title": "Who Says Michelangelo Was Right? Conflicting Visions of the Past in Early Modern Prints",
+      "author": "Monique Webber",
+      "url": "https://publicdomainreview.org/essay/who-says-michelangelo-was-right-conflicting-visions-of-the-past-in-early-modern-prints/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/a-queer-night-in-paris",
+      "title": "A Queer Night in Paris",
+      "author": "Guy de Maupassant",
+      "url": "https://www.libraryofshortstories.com/onlinereader/a-queer-night-in-paris",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-11-29T03:40:23.002Z"
   }
 }
