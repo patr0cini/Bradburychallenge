@@ -1233,5 +1233,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-11-29T03:40:23.002Z"
+  },
+  "2026-11-30": {
+    "poem": {
+      "id": "lithub:lithub.com/game-with-failed-absolute",
+      "title": "Game With Failed Absolute",
+      "author": "Joan Naviyuk Kane",
+      "url": "https://lithub.com/game-with-failed-absolute/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/my-brothers-ghost-on-race-and-grief-in-los-angeles",
+      "title": "My Brother’s Ghost: On Race and Grief in Los Angeles",
+      "author": "Nico Slate",
+      "url": "https://lareviewofbooks.org/article/my-brothers-ghost-on-race-and-grief-in-los-angeles/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/every-forest-every-film",
+      "title": "Every Forest, Every Film",
+      "author": "Marie-Helene Bertino",
+      "url": "https://lithub.com/every-forest-every-film/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-11-30T04:07:37.726Z"
   }
 }
