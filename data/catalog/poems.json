@@ -3761,7 +3761,7 @@
     "id": "lithub:lithub.com/the-rib-remembers-a-poem-by-awuor-ouma",
     "source": "lithub",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "active": true
   },
   {
@@ -14942,7 +14942,7 @@
     "id": "nybooks:nybooks.com/articles/2026/12/03/our-lady-of-beverly-tx-susana-plotts-pineda",
     "source": "nybooks",
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "active": true
   },
   {
@@ -14954,7 +14954,43 @@
     "id": "nybooks:nybooks.com/articles/2026/12/03/why-i-go-to-the-movies-alone-aaron-fagan",
     "source": "nybooks",
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
+    "active": true
+  },
+  {
+    "category": "poem",
+    "title": "City",
+    "author": "Tamara Barnett-Herrin",
+    "url": "https://www.nybooks.com/articles/2026/12/17/city-tamara-barnett-herrin/",
+    "paywalled": false,
+    "id": "nybooks:nybooks.com/articles/2026/12/17/city-tamara-barnett-herrin",
+    "source": "nybooks",
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "active": true
+  },
+  {
+    "category": "poem",
+    "title": "Fall",
+    "author": "Tamara Barnett-Herrin",
+    "url": "https://www.nybooks.com/articles/2026/12/17/fall-tamara-barnett-herrin/",
+    "paywalled": false,
+    "id": "nybooks:nybooks.com/articles/2026/12/17/fall-tamara-barnett-herrin",
+    "source": "nybooks",
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "active": true
+  },
+  {
+    "category": "poem",
+    "title": "The Dead Mall",
+    "author": "Aaron Poochigian",
+    "url": "https://www.nybooks.com/articles/2026/12/17/the-dead-mall-aaron-poochigian/",
+    "paywalled": false,
+    "id": "nybooks:nybooks.com/articles/2026/12/17/the-dead-mall-aaron-poochigian",
+    "source": "nybooks",
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
     "active": true
   },
   {
