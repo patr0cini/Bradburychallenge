@@ -1293,5 +1293,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-01T11:42:24.707Z"
+  },
+  "2026-12-02": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/sea-break",
+      "title": "Sea break",
+      "author": "Vidyan Ravinthiran",
+      "url": "https://poetryarchive.org/poem/sea-break/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/stranger-guest-literature-pregnancy-new-motherhood",
+      "title": "The Stranger Guest: The Literature of Pregnancy and New Motherhood",
+      "author": "Lily Gurton-Wachter",
+      "url": "https://lareviewofbooks.org/article/stranger-guest-literature-pregnancy-new-motherhood/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/tortillas-burning",
+      "title": "Tortillas Burning",
+      "author": "Carribean Fragoza",
+      "url": "https://lithub.com/tortillas-burning/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-02T18:07:47.805Z"
   }
 }
