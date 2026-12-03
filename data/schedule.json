@@ -1323,5 +1323,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-02T18:07:47.805Z"
+  },
+  "2026-12-03": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/circuit-judge",
+      "title": "The Circuit Judge",
+      "author": "Edgar Lee Masters",
+      "url": "https://rpo.library.utoronto.ca/content/circuit-judge",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/The_Essays_of_Francis_Bacon/L_Of_Studies",
+      "title": "Of Studies",
+      "author": "Francis Bacon",
+      "url": "https://en.wikisource.org/wiki/The_Essays_of_Francis_Bacon/L_Of_Studies",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-planet-of-the-dead",
+      "title": "The Planet of the Dead",
+      "author": "Clark Ashton Smith",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-planet-of-the-dead",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-03T22:03:36.591Z"
   }
 }
