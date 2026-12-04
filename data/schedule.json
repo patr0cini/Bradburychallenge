@@ -1353,5 +1353,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-03T22:03:36.591Z"
+  },
+  "2026-12-04": {
+    "poem": {
+      "id": "nybooks:nybooks.com/articles/2003/07/17/reproduction",
+      "title": "Reproduction",
+      "author": "Mark Ford",
+      "url": "https://www.nybooks.com/articles/2003/07/17/reproduction/",
+      "source": "nybooks",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/industry-ingenuity-and-fracture-on-john-mcphee",
+      "title": "Industry, Ingenuity, and Fracture: On John McPhee",
+      "author": "Daniel Solomon",
+      "url": "https://lareviewofbooks.org/article/industry-ingenuity-and-fracture-on-john-mcphee/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/the-old-princess",
+      "title": "The Old Princess",
+      "author": "Jenny Diski",
+      "url": "https://lithub.com/the-old-princess/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-04T00:49:01.112Z"
   }
 }
