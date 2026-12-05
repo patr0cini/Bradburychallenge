@@ -1383,5 +1383,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-04T00:49:01.112Z"
+  },
+  "2026-12-05": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/darwin",
+      "title": "Darwin",
+      "author": "Robert Winkworth Norwood",
+      "url": "https://rpo.library.utoronto.ca/content/darwin",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/eugene-francois-vidocq-and-the-birth-of-the-detective",
+      "title": "Eugène-François Vidocq and the Birth of the Detective",
+      "author": "Daisy Sainsbury",
+      "url": "https://publicdomainreview.org/essay/eugene-francois-vidocq-and-the-birth-of-the-detective/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/a-deal-in-old-masters",
+      "title": "A Deal in Old Masters",
+      "author": "Aldous Huxley",
+      "url": "https://www.libraryofshortstories.com/onlinereader/a-deal-in-old-masters",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-05T04:13:25.595Z"
   }
 }
