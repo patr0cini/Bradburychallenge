@@ -1413,5 +1413,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-05T04:13:25.595Z"
+  },
+  "2026-12-06": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/murderer-part-i",
+      "title": "The Murderer (Part I)",
+      "author": "Luke Kennard",
+      "url": "https://poetryarchive.org/poem/murderer-part-i/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/the-puerility-of-purity-how-franzens-latest-novel-rewrites-an-edith-wharton-novel-youve-probably-never-heard-of",
+      "title": "The Puerility of “Purity”: How Franzen’s Latest Novel Rewrites an Edith Wharton Novel You’ve Probably Never Heard Of",
+      "author": "Sheila Liming",
+      "url": "https://lareviewofbooks.org/article/the-puerility-of-purity-how-franzens-latest-novel-rewrites-an-edith-wharton-novel-youve-probably-never-heard-of/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/liquid-glass",
+      "title": "Liquid Glass",
+      "author": "Percival Everett",
+      "url": "https://lithub.com/liquid-glass/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-06T03:52:04.719Z"
   }
 }
