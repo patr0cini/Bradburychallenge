@@ -1443,5 +1443,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-06T03:52:04.719Z"
+  },
+  "2026-12-07": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/shakespeares-sonnets-when-my-love-swears-she-made-truth",
+      "title": "Shakespeare's Sonnets: When my love swears that she is made of truth",
+      "author": "William Shakespeare",
+      "url": "https://rpo.library.utoronto.ca/content/shakespeares-sonnets-when-my-love-swears-she-made-truth",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/The_Spirit_of_the_Age/Mr._Southey",
+      "title": "Mr. Southey",
+      "author": "William Hazlitt",
+      "url": "https://en.wikisource.org/wiki/The_Spirit_of_the_Age/Mr._Southey",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-man-who-could-work-miracles",
+      "title": "The Man Who Could Work Miracles",
+      "author": "H. G. Wells",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-man-who-could-work-miracles",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-07T04:10:35.444Z"
   }
 }
