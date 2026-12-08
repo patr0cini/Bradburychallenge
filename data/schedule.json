@@ -1473,5 +1473,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-07T04:10:35.444Z"
+  },
+  "2026-12-08": {
+    "poem": {
+      "id": "nybooks:nybooks.com/articles/1964/06/25/ohare-airport",
+      "title": "O’Hare Airport",
+      "author": "Paul Goodman",
+      "url": "https://www.nybooks.com/articles/1964/06/25/ohare-airport/",
+      "source": "nybooks",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/the-denunciation-of-vanessa-place",
+      "title": "The Denunciation of Vanessa Place",
+      "author": "Kim Calder",
+      "url": "https://lareviewofbooks.org/article/the-denunciation-of-vanessa-place/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/the-fellow",
+      "title": "The Fellow",
+      "author": "Joy Williams",
+      "url": "https://lithub.com/the-fellow/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-08T08:07:44.163Z"
   }
 }
