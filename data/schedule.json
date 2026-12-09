@@ -1503,5 +1503,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-08T08:07:44.163Z"
+  },
+  "2026-12-09": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/jet-ring-sent",
+      "title": "A Jet Ring Sent",
+      "author": "John Donne",
+      "url": "https://rpo.library.utoronto.ca/content/jet-ring-sent",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/the-eternal-guffaw-john-leech-and-the-comic-history-of-rome",
+      "title": "The Eternal Guffaw: John Leech and The Comic History of Rome",
+      "author": "Caroline Wazer",
+      "url": "https://publicdomainreview.org/essay/the-eternal-guffaw-john-leech-and-the-comic-history-of-rome/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-lumber-room",
+      "title": "The Lumber Room",
+      "author": "Saki",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-lumber-room",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-09T07:37:18.161Z"
   }
 }
