@@ -1533,5 +1533,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-09T07:37:18.161Z"
+  },
+  "2026-12-10": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/follow-food",
+      "title": "Follow the Food",
+      "author": "Tom Raworth",
+      "url": "https://poetryarchive.org/poem/follow-food/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/the-program-era-and-the-mainly-white-room",
+      "title": "The Program Era and the Mainly White Room",
+      "author": "Juliana Spahr & Stephanie Young",
+      "url": "https://lareviewofbooks.org/article/the-program-era-and-the-mainly-white-room/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/scratching",
+      "title": "Scratching",
+      "author": "Demree McGhee",
+      "url": "https://lithub.com/scratching/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-10T11:13:51.977Z"
   }
 }
