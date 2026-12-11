@@ -1563,5 +1563,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-10T11:13:51.977Z"
+  },
+  "2026-12-11": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/old-clock-stairs",
+      "title": "The Old Clock on the Stairs",
+      "author": "Henry Wadsworth Longfellow",
+      "url": "https://rpo.library.utoronto.ca/content/old-clock-stairs",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/Essays:_First_Series/Circles",
+      "title": "Circles",
+      "author": "Ralph Waldo Emerson",
+      "url": "https://en.wikisource.org/wiki/Essays:_First_Series/Circles",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/miss-cubbidge-and-the-dragon-of-romance",
+      "title": "Miss Cubbidge and the Dragon of Romance",
+      "author": "Lord Dunsany",
+      "url": "https://www.libraryofshortstories.com/onlinereader/miss-cubbidge-and-the-dragon-of-romance",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-11T11:59:09.434Z"
   }
 }
