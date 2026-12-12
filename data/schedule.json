@@ -1593,5 +1593,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-11T11:59:09.434Z"
+  },
+  "2026-12-12": {
+    "poem": {
+      "id": "lithub:lithub.com/as-the-hart-panteth-after-the-water-brooks-a-poem-by-luke-hathaway",
+      "title": "As the Hart Panteth After the Water Brooks",
+      "author": "Luke Hathaway",
+      "url": "https://lithub.com/as-the-hart-panteth-after-the-water-brooks-a-poem-by-luke-hathaway/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/keller",
+      "title": "Keller",
+      "author": "Kim Gordon",
+      "url": "https://lareviewofbooks.org/article/keller/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/dale-dale-dale",
+      "title": "¡Dale, Dale, Dale!",
+      "author": "Michael Jaime-Becerra",
+      "url": "https://lithub.com/dale-dale-dale/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-12T12:16:35.957Z"
   }
 }
