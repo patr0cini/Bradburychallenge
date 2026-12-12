@@ -28,41 +28,41 @@
     "lastRun": "2026-10-17T21:31:12.559Z"
   },
   "larb": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
     "lastRun": "2026-12-01T21:10:02.992Z",
-    "lastError": "2026-12-11: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
+    "lastError": "2026-12-12: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
   },
   "wikisource": {
     "lastAttempt": "2026-11-17T11:55:15.988Z",
     "lastRun": "2026-11-17T11:55:15.988Z"
   },
   "americanliterature": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "granta": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "newyorker": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "nplusone": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "parisreview": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "poetryfoundation": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "publicbooks": {
-    "lastAttempt": "2026-12-11T19:38:40.669Z",
-    "lastRun": "2026-12-11T19:38:40.669Z"
+    "lastAttempt": "2026-12-12T18:18:14.027Z",
+    "lastRun": "2026-12-12T18:18:14.027Z"
   },
   "publicdomainreview": {
     "lastAttempt": "2026-12-10T18:16:48.566Z",
