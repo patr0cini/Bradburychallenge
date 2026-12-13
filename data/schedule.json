@@ -1623,5 +1623,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-12T12:16:35.957Z"
+  },
+  "2026-12-13": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/his-prayer-ben-jonson",
+      "title": "His Prayer to Ben Jonson",
+      "author": "Robert Herrick",
+      "url": "https://rpo.library.utoronto.ca/content/his-prayer-ben-jonson",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/bright-as-a-feather",
+      "title": "As Bright as a Feather: Ostriches, Home Dyeing, and the Global Plume Trade",
+      "author": "Whitney Rakich",
+      "url": "https://publicdomainreview.org/essay/bright-as-a-feather/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/his-last-bow",
+      "title": "His Last Bow",
+      "author": "Arthur Conan Doyle",
+      "url": "https://www.libraryofshortstories.com/onlinereader/his-last-bow",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-13T09:57:55.915Z"
   }
 }
