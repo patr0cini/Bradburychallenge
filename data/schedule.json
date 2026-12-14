@@ -1653,5 +1653,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-13T09:57:55.915Z"
+  },
+  "2026-12-14": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/from-figure-landscape-5",
+      "title": "From ‘Figure in a Landscape’ (5)",
+      "author": "Anna Crowe",
+      "url": "https://poetryarchive.org/poem/from-figure-landscape-5/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/the-things-we-carried-to-chemo",
+      "title": "The Things We Carried to Chemo",
+      "author": "Lisa Glatt",
+      "url": "https://lareviewofbooks.org/article/the-things-we-carried-to-chemo/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/who-we-are",
+      "title": "Who We Are",
+      "author": "Camille Acker",
+      "url": "https://lithub.com/who-we-are/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-14T10:38:41.738Z"
   }
 }
