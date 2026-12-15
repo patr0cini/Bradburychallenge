@@ -1683,5 +1683,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-14T10:38:41.738Z"
+  },
+  "2026-12-15": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/faerie-queene-book-1-canto-1-1596",
+      "title": "The Faerie Queene, Book 1, Canto 1 (1596)",
+      "author": "Edmund Spenser",
+      "url": "https://rpo.library.utoronto.ca/content/faerie-queene-book-1-canto-1-1596",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/Heretics_(Chesterton)/Chapter_19",
+      "title": "Slum Novelists and the Slums",
+      "author": "G. K. Chesterton",
+      "url": "https://en.wikisource.org/wiki/Heretics_(Chesterton)/Chapter_19",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-garden-party",
+      "title": "The Garden Party",
+      "author": "Katherine Mansfield",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-garden-party",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-15T16:41:18.067Z"
   }
 }
