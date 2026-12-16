@@ -1713,5 +1713,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-15T16:41:18.067Z"
+  },
+  "2026-12-16": {
+    "poem": {
+      "id": "nybooks:nybooks.com/articles/1993/09/23/a-waltz-dream",
+      "title": "A Waltz Dream",
+      "author": "John Ashbery",
+      "url": "https://www.nybooks.com/articles/1993/09/23/a-waltz-dream/",
+      "source": "nybooks",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/unsettled-enough",
+      "title": "Unsettled Enough",
+      "author": "Nitish Pahwa",
+      "url": "https://lareviewofbooks.org/article/unsettled-enough/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/how-to-lose",
+      "title": "How to Lose",
+      "author": "Victoria Patterson",
+      "url": "https://lithub.com/how-to-lose/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-16T10:09:59.430Z"
   }
 }
