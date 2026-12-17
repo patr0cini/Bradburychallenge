@@ -1743,5 +1743,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-16T10:09:59.430Z"
+  },
+  "2026-12-17": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/star-0",
+      "title": "The Star",
+      "author": "Henry Vaughan",
+      "url": "https://rpo.library.utoronto.ca/content/star-0",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/accuracy-and-elegance-in-cheselden-s-osteographia-1733",
+      "title": "Accuracy and Elegance in Cheselden’s Osteographia (1733)",
+      "author": "Monique Kornell",
+      "url": "https://publicdomainreview.org/essay/accuracy-and-elegance-in-cheselden-s-osteographia-1733/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-giant-wistaria",
+      "title": "The Giant Wistaria",
+      "author": "Charlotte Perkins Gilman",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-giant-wistaria",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-17T03:10:40.529Z"
   }
 }
