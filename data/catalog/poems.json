@@ -1817,6 +1817,18 @@
   },
   {
     "category": "poem",
+    "title": "Lipstick",
+    "author": "Aseel A. Salama",
+    "url": "https://lithub.com/lipstick-a-poem-by-aseel-a-salama/",
+    "paywalled": false,
+    "id": "lithub:lithub.com/lipstick-a-poem-by-aseel-a-salama",
+    "source": "lithub",
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17",
+    "active": true
+  },
+  {
+    "category": "poem",
     "title": "Listening to Abida Parveen on Loop, I Understand Why I Miss Home and Why It Must Be So",
     "author": "Tishani Doshi",
     "url": "https://lithub.com/listening-to-abida-parveen-on-loop-i-understand-why-i-miss-home-and-why-it-must-be-so/",
@@ -14966,7 +14978,7 @@
     "id": "nybooks:nybooks.com/articles/2026/12/17/city-tamara-barnett-herrin",
     "source": "nybooks",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-09",
+    "lastSeen": "2026-12-17",
     "active": true
   },
   {
@@ -14978,7 +14990,7 @@
     "id": "nybooks:nybooks.com/articles/2026/12/17/fall-tamara-barnett-herrin",
     "source": "nybooks",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-09",
+    "lastSeen": "2026-12-17",
     "active": true
   },
   {
@@ -14990,7 +15002,7 @@
     "id": "nybooks:nybooks.com/articles/2026/12/17/the-dead-mall-aaron-poochigian",
     "source": "nybooks",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-09",
+    "lastSeen": "2026-12-17",
     "active": true
   },
   {

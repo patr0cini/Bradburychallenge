@@ -260,7 +260,12 @@
     "https://www.libraryofshortstories.com/onlinereader/the-winds-message": "género excluído: poetry",
     "https://www.libraryofshortstories.com/onlinereader/the-wise-men-of-gotham": "género excluído: childrens",
     "https://www.libraryofshortstories.com/onlinereader/the-wolf-and-the-seven-little-kids": "género excluído: childrens",
-    "https://www.libraryofshortstories.com/onlinereader/the-wolf-in-sheeps-clothing": "género excluído: childrens"
+    "https://www.libraryofshortstories.com/onlinereader/the-wolf-in-sheeps-clothing": "género excluído: childrens",
+    "https://www.libraryofshortstories.com/onlinereader/the-fairy-city": "género excluído: childrens",
+    "https://www.libraryofshortstories.com/onlinereader/king-grisly-beard": "género excluído: childrens",
+    "https://www.libraryofshortstories.com/onlinereader/the-magic-well": "género excluído: childrens",
+    "https://www.libraryofshortstories.com/onlinereader/the-princes-palace": "género excluído: childrens",
+    "https://www.libraryofshortstories.com/onlinereader/the-salad": "género excluído: childrens"
   },
   "lithub": {
     "https://lithub.com/a-poem-by-antonella-anedda/": "não é um poema individual (conjunto de poemas, artigo ou notícia)",
@@ -1207,7 +1212,8 @@
     "https://lithub.com/the-natural-elements/": "não é um conto (título sem aspas: notícia, prémio ou apresentação)",
     "https://lithub.com/arabic-music-a-poem-by-mahmoud-darwish/": "não é um poema individual (conjunto de poemas, artigo ou notícia)",
     "https://lithub.com/hyena-boys/": "excerto de romance",
-    "https://lithub.com/notes-on-ethology/": "excerto de romance"
+    "https://lithub.com/notes-on-ethology/": "excerto de romance",
+    "https://lithub.com/four-poems-by-colin-drohan/": "não é um poema individual (conjunto de poemas, artigo ou notícia)"
   },
   "lrb": {
     "https://www.lrb.co.uk/the-paper/v48/n19/camille-ralphs/eejip-eejip": "recensão",
