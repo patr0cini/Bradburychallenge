@@ -1773,5 +1773,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-17T03:10:40.529Z"
+  },
+  "2026-12-18": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/fish",
+      "title": "Fish",
+      "author": "Brian Turner",
+      "url": "https://poetryarchive.org/poem/fish/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/chasing-after-home-or-running-away-from-it-derrick-austin-and-shangyang-fang-discuss-their-new-collections",
+      "title": "Chasing After Home or Running Away from It: Derrick Austin and Shangyang Fang Discuss Their New Collections",
+      "author": "Derrick Austin & Shangyang Fang",
+      "url": "https://lareviewofbooks.org/article/chasing-after-home-or-running-away-from-it-derrick-austin-and-shangyang-fang-discuss-their-new-collections/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/sing-to-it",
+      "title": "Sing to It",
+      "author": "Amy Hempel",
+      "url": "https://lithub.com/sing-to-it/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-18T02:07:07.231Z"
   }
 }
