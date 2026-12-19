@@ -1803,5 +1803,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-18T02:07:07.231Z"
+  },
+  "2026-12-19": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/last-rites",
+      "title": "Last Rites",
+      "author": "Francis Reginald Scott",
+      "url": "https://rpo.library.utoronto.ca/content/last-rites",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/The_Common_Reader/Dr._Bentley",
+      "title": "Dr. Bentley",
+      "author": "Virginia Woolf",
+      "url": "https://en.wikisource.org/wiki/The_Common_Reader/Dr._Bentley",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/confession",
+      "title": "Confession",
+      "author": "Jack London",
+      "url": "https://www.libraryofshortstories.com/onlinereader/confession",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-19T01:59:13.502Z"
   }
 }
