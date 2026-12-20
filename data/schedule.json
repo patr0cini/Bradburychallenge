@@ -1833,5 +1833,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-19T01:59:13.502Z"
+  },
+  "2026-12-20": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/song-death-watch-beetle",
+      "title": "Song of the Death-Watch Beetle",
+      "author": "John Heath Stubbs",
+      "url": "https://poetryarchive.org/poem/song-death-watch-beetle/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/after-the-leap-marriage-and-philosophy-in-george-eliot-and-soren-kierkegaard",
+      "title": "After the Leap: Marriage and Philosophy in George Eliot and Søren Kierkegaard",
+      "author": "Clare Carlisle",
+      "url": "https://lareviewofbooks.org/article/after-the-leap-marriage-and-philosophy-in-george-eliot-and-soren-kierkegaard/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/cosmogony",
+      "title": "The Poisoners",
+      "author": "Lucy Ives",
+      "url": "https://lithub.com/cosmogony/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-20T01:48:27.622Z"
   }
 }
