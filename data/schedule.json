@@ -1863,5 +1863,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-20T01:48:27.622Z"
+  },
+  "2026-12-21": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/house-life-36-life-love",
+      "title": "The House of Life: 36. Life-in-Love",
+      "author": "Dante Gabriel Rossetti",
+      "url": "https://rpo.library.utoronto.ca/content/house-life-36-life-love",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/mother-gooses-french-birth-1697-and-british-afterlife-1729",
+      "title": "Mother Goose’s French Birth (1697) and British Afterlife (1729)",
+      "author": "Christine Jones",
+      "url": "https://publicdomainreview.org/essay/mother-gooses-french-birth-1697-and-british-afterlife-1729/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/god-sees-the-truth-but-waits",
+      "title": "God Sees the Truth, But Waits",
+      "author": "Leo Tolstoy",
+      "url": "https://www.libraryofshortstories.com/onlinereader/god-sees-the-truth-but-waits",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-21T01:58:17.224Z"
   }
 }
