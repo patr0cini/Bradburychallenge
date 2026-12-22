@@ -1893,5 +1893,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-21T01:58:17.224Z"
+  },
+  "2026-12-22": {
+    "poem": {
+      "id": "nybooks:nybooks.com/articles/2022/02/10/ode-to-february-in-new-york-jessica-greenbaum",
+      "title": "Ode to February in New York",
+      "author": "Jessica Greenbaum",
+      "url": "https://www.nybooks.com/articles/2022/02/10/ode-to-february-in-new-york-jessica-greenbaum/",
+      "source": "nybooks",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/new-weird-queer-cozy-science-speculative-fiction-manifesto",
+      "title": "Don’t Get Too Cozy",
+      "author": "Rebekah Sheldon & Samantha Chirtel & Tess J. Given & Brianna Best",
+      "url": "https://lareviewofbooks.org/article/new-weird-queer-cozy-science-speculative-fiction-manifesto/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/guns-are-safer-for-children-than-laundry-detergent",
+      "title": "Guns Are Safer For Children Than Laundry Detergent",
+      "author": "Miriam Cohen",
+      "url": "https://lithub.com/guns-are-safer-for-children-than-laundry-detergent/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-22T03:50:02.005Z"
   }
 }
