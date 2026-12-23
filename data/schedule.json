@@ -1923,5 +1923,36 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-22T03:50:02.005Z"
+  },
+  "2026-12-23": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/suitcase",
+      "title": "The Suitcase",
+      "author": "Carmine Starnino",
+      "url": "https://rpo.library.utoronto.ca/content/suitcase",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XV",
+      "title": "Of the punishment of cowardice",
+      "author": "Michel de Montaigne",
+      "url": "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XV",
+      "source": "wikisource",
+      "paywalled": false,
+      "translator": "Charles Cotton",
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-book",
+      "title": "The Book",
+      "author": "H. P. Lovecraft",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-book",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-23T03:16:04.033Z"
   }
 }
