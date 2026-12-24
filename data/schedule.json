@@ -1954,5 +1954,36 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-23T03:16:04.033Z"
+  },
+  "2026-12-24": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/aurora-leigh-extract-sweetness-england",
+      "title": "Aurora Leigh (Extract: ‘The Sweetness of England’)",
+      "author": "Elizabeth Barrett Browning",
+      "url": "https://poetryarchive.org/poem/aurora-leigh-extract-sweetness-england/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/edward-albees-beautiful-venom",
+      "title": "Edward Albee’s Beautiful Venom",
+      "author": "Shehryar Fazli",
+      "url": "https://lareviewofbooks.org/article/edward-albees-beautiful-venom/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/the-waters-of-time",
+      "title": "The Waters of Time",
+      "author": "Mia Couto",
+      "url": "https://lithub.com/the-waters-of-time/",
+      "source": "lithub",
+      "paywalled": false,
+      "translator": "Eric M.B. Becker",
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-24T03:09:29.928Z"
   }
 }
