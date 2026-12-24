@@ -1,15 +1,15 @@
 {
   "libraryofshortstories": {
-    "lastAttempt": "2026-12-17T09:54:57.074Z",
-    "lastRun": "2026-12-17T09:54:57.074Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "lithub": {
-    "lastAttempt": "2026-12-17T09:54:57.074Z",
-    "lastRun": "2026-12-17T09:54:57.074Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "nybooks": {
-    "lastAttempt": "2026-12-17T09:54:57.074Z",
-    "lastRun": "2026-12-17T09:54:57.074Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "poetryinternational": {
     "lastAttempt": "2026-10-17T16:59:11.809Z",
@@ -28,41 +28,41 @@
     "lastRun": "2026-10-17T21:31:12.559Z"
   },
   "larb": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
     "lastRun": "2026-12-01T21:10:02.992Z",
-    "lastError": "2026-12-23: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
+    "lastError": "2026-12-24: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
   },
   "wikisource": {
     "lastAttempt": "2026-12-15T23:11:34.827Z",
     "lastRun": "2026-12-15T23:11:34.827Z"
   },
   "americanliterature": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "granta": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "newyorker": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "nplusone": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "parisreview": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "poetryfoundation": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "publicbooks": {
-    "lastAttempt": "2026-12-23T10:06:21.786Z",
-    "lastRun": "2026-12-23T10:06:21.786Z"
+    "lastAttempt": "2026-12-24T10:26:42.049Z",
+    "lastRun": "2026-12-24T10:26:42.049Z"
   },
   "publicdomainreview": {
     "lastAttempt": "2026-12-18T09:39:20.260Z",
