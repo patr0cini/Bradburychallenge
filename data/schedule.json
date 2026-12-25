@@ -1985,5 +1985,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-24T03:09:29.928Z"
+  },
+  "2026-12-25": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/town-eclogues-wednesday-tete-tete",
+      "title": "Town Eclogues: Wednesday; The Tête à Tête",
+      "author": "Lady Mary Wortley Montagu",
+      "url": "https://rpo.library.utoronto.ca/content/town-eclogues-wednesday-tete-tete",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/vernon-lees-satan-the-waster-pacifism-and-the-avant-garde",
+      "title": "Vernon Lee’s Satan the Waster: Pacifism and the Avant-Garde",
+      "author": "Amanda Gagel",
+      "url": "https://publicdomainreview.org/essay/vernon-lees-satan-the-waster-pacifism-and-the-avant-garde/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/abel-and-his-great-adventure",
+      "title": "Abel and His Great Adventure",
+      "author": "L. M. Montgomery",
+      "url": "https://www.libraryofshortstories.com/onlinereader/abel-and-his-great-adventure",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-25T02:59:20.477Z"
   }
 }
