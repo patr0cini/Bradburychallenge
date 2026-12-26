@@ -2015,5 +2015,36 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-25T02:59:20.477Z"
+  },
+  "2026-12-26": {
+    "poem": {
+      "id": "lithub:lithub.com/read-cruise-control-a-new-poem-by-eric-amling",
+      "title": "Cruise Control",
+      "author": "Eric Amling",
+      "url": "https://lithub.com/read-cruise-control-a-new-poem-by-eric-amling/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/letter-to-the-editor-timothy-aubry-responds-to-jean-thomas-tremblays-review-his-guilty-aesthetic-pleasures",
+      "title": "Letter to the Editor: Timothy Aubry Responds to Jean-Thomas Tremblay’s Review of His “Guilty Aesthetic Pleasures”",
+      "author": "Timothy Aubry",
+      "url": "https://lareviewofbooks.org/article/letter-to-the-editor-timothy-aubry-responds-to-jean-thomas-tremblays-review-his-guilty-aesthetic-pleasures/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/gabriela-aleman",
+      "title": "Baptism",
+      "author": "Gabriela Alemán",
+      "url": "https://lithub.com/gabriela-aleman/",
+      "source": "lithub",
+      "paywalled": false,
+      "translator": "Mary Ellen Fieweger",
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-26T02:53:56.657Z"
   }
 }
