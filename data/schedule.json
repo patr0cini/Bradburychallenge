@@ -2046,5 +2046,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-26T02:53:56.657Z"
+  },
+  "2026-12-27": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/female-species",
+      "title": "The Female of the Species",
+      "author": "Rudyard Kipling",
+      "url": "https://rpo.library.utoronto.ca/content/female-species",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/the-life-and-work-of-nehemiah-grew",
+      "title": "The Life and Work of Nehemiah Grew",
+      "author": "Brian Garret",
+      "url": "https://publicdomainreview.org/essay/the-life-and-work-of-nehemiah-grew/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-god-in-the-bowl",
+      "title": "The God in the Bowl",
+      "author": "Robert E. Howard",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-god-in-the-bowl",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-27T02:27:25.529Z"
   }
 }
