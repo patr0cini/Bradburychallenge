@@ -2107,5 +2107,36 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-28T02:46:29.520Z"
+  },
+  "2026-12-29": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/spirit",
+      "title": "The Spirit",
+      "author": "Geoffrey Anketell Studdert Kennedy",
+      "url": "https://rpo.library.utoronto.ca/content/spirit",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/Studies_in_the_History_of_the_Renaissance/Joachim_du_Bellay",
+      "title": "Joachim du Bellay",
+      "author": "Walter Pater",
+      "url": "https://en.wikisource.org/wiki/Studies_in_the_History_of_the_Renaissance/Joachim_du_Bellay",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/about-love",
+      "title": "About Love",
+      "author": "Anton Chekhov",
+      "url": "https://www.libraryofshortstories.com/onlinereader/about-love",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "translator": "Constance Garnett",
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-29T04:37:04.012Z"
   }
 }
