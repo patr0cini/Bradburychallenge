@@ -2138,5 +2138,36 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-29T04:37:04.012Z"
+  },
+  "2026-12-30": {
+    "poem": {
+      "id": "nybooks:nybooks.com/articles/2017/11/23/caute",
+      "title": "Caute",
+      "author": "Ryszard Krynicki",
+      "url": "https://www.nybooks.com/articles/2017/11/23/caute/",
+      "source": "nybooks",
+      "paywalled": false,
+      "translator": "Clare Cavanagh",
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/taking-the-waters-in-desert-hot-springs",
+      "title": "Taking the Waters in Desert Hot Springs",
+      "author": "Ariana Kelly",
+      "url": "https://lareviewofbooks.org/article/taking-the-waters-in-desert-hot-springs/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/lets-play-dead",
+      "title": "Let’s Play Dead",
+      "author": "Senaa Ahmad",
+      "url": "https://lithub.com/lets-play-dead/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-30T03:26:59.375Z"
   }
 }
