@@ -1824,7 +1824,7 @@
     "id": "lithub:lithub.com/lipstick-a-poem-by-aseel-a-salama",
     "source": "lithub",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-24",
+    "lastSeen": "2026-12-31",
     "active": true
   },
   {
@@ -15003,6 +15003,18 @@
     "source": "nybooks",
     "firstSeen": "2026-12-01",
     "lastSeen": "2026-12-17",
+    "active": true
+  },
+  {
+    "category": "poem",
+    "title": "My God, We’re Surrounded",
+    "author": "Courtney Bush",
+    "url": "https://www.nybooks.com/articles/2027/01/14/my-god-were-surrounded-courtney-bush/",
+    "paywalled": false,
+    "id": "nybooks:nybooks.com/articles/2027/01/14/my-god-were-surrounded-courtney-bush",
+    "source": "nybooks",
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
     "active": true
   },
   {
