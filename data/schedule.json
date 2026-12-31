@@ -2169,5 +2169,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-30T03:26:59.375Z"
+  },
+  "2026-12-31": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/outlook",
+      "title": "Outlook",
+      "author": "Archibald Lampman",
+      "url": "https://rpo.library.utoronto.ca/content/outlook",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "publicdomainreview:publicdomainreview.org/essay/the-art-of-whaling",
+      "title": "The Art of Whaling: Illustrations from the Logbooks of Nantucket Whaleships",
+      "author": "Jessica Boyall",
+      "url": "https://publicdomainreview.org/essay/the-art-of-whaling/",
+      "source": "publicdomainreview",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-lady-or-the-tiger",
+      "title": "The Lady, or the Tiger?",
+      "author": "Frank Stockton",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-lady-or-the-tiger",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2026-12-31T03:37:47.502Z"
   }
 }
