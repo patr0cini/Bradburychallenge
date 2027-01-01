@@ -2199,5 +2199,35 @@
       "previousUses": 0
     },
     "createdAt": "2026-12-31T03:37:47.502Z"
+  },
+  "2027-01-01": {
+    "poem": {
+      "id": "poetryarchive:poetryarchive.org/poem/hurricane-hits-england",
+      "title": "Hurricane Hits England",
+      "author": "Grace Nichols",
+      "url": "https://poetryarchive.org/poem/hurricane-hits-england/",
+      "source": "poetryarchive",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "larb:lareviewofbooks.org/article/l-a-booksellers-on-their-favorite-reads-of-2023",
+      "title": "L.A. Booksellers on Their Favorite Reads of 2023",
+      "author": "LARB Staff",
+      "url": "https://lareviewofbooks.org/article/l-a-booksellers-on-their-favorite-reads-of-2023/",
+      "source": "larb",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "lithub:lithub.com/bee-on-a-string",
+      "title": "Bee on a String",
+      "author": "Siamak Vossoughi",
+      "url": "https://lithub.com/bee-on-a-string/",
+      "source": "lithub",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2027-01-01T03:43:54.502Z"
   }
 }
