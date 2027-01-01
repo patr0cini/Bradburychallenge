@@ -28,45 +28,46 @@
     "lastRun": "2026-10-17T21:31:12.559Z"
   },
   "larb": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
     "lastRun": "2026-12-01T21:10:02.992Z",
-    "lastError": "2026-12-31: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
+    "lastError": "2027-01-01: HTTP 403 em https://lareviewofbooks.org/articles/essays/all/?page=1"
   },
   "wikisource": {
     "lastAttempt": "2026-12-15T23:11:34.827Z",
     "lastRun": "2026-12-15T23:11:34.827Z"
   },
   "americanliterature": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "granta": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "newyorker": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "nplusone": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "parisreview": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "poetryfoundation": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "publicbooks": {
-    "lastAttempt": "2026-12-31T10:59:48.507Z",
-    "lastRun": "2026-12-31T10:59:48.507Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2027-01-01T11:09:06.994Z"
   },
   "publicdomainreview": {
-    "lastAttempt": "2026-12-25T10:38:14.061Z",
-    "lastRun": "2026-12-25T10:38:14.061Z"
+    "lastAttempt": "2027-01-01T11:09:06.994Z",
+    "lastRun": "2026-12-25T10:38:14.061Z",
+    "lastError": "2027-01-01: HTTP 404 em https://publicdomainreview.org/page-data/essays/page-data.json"
   },
   "gutenberg": {
     "lastAttempt": "2026-11-10T20:05:08.427Z",
