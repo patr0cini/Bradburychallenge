@@ -2229,5 +2229,35 @@
       "previousUses": 0
     },
     "createdAt": "2027-01-01T03:43:54.502Z"
+  },
+  "2027-01-02": {
+    "poem": {
+      "id": "rpo:rpo.library.utoronto.ca/content/effet-de-nuit",
+      "title": "Effet de nuit",
+      "author": "Paul Verlaine",
+      "url": "https://rpo.library.utoronto.ca/content/effet-de-nuit",
+      "source": "rpo",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "essay": {
+      "id": "wikisource:en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+      "title": "Resistance to Civil Government",
+      "author": "Henry David Thoreau",
+      "url": "https://en.wikisource.org/wiki/Aesthetic_Papers/Resistance_to_Civil_Government",
+      "source": "wikisource",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "story": {
+      "id": "libraryofshortstories:libraryofshortstories.com/onlinereader/the-stranger",
+      "title": "The Stranger",
+      "author": "Ambrose Bierce",
+      "url": "https://www.libraryofshortstories.com/onlinereader/the-stranger",
+      "source": "libraryofshortstories",
+      "paywalled": false,
+      "previousUses": 0
+    },
+    "createdAt": "2027-01-02T03:19:08.800Z"
   }
 }
